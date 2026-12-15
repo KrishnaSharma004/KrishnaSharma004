@@ -1,4 +1,4 @@
-<h2 align="center">Competitive programmer</h3>
+<h2 align="center">Krishna Sharma</h3>
 
 <h3 align="center">About Me</h2>
 <p align="left">
