@@ -1,16 +1,5 @@
 <h2 align="center">Krishna Sharma</h3>
 
-<h3 align="center">About Me</h2>
-<p align="left">
-  <samp>
-    🔭 I'm currently pursuing Btech(Hons.)CSE in AI<br>
-    🚀 I’m passionate about competitive programming<br>
-    🌱 I’m currently learning AI/ML and Web Development<br>
-    💬 Ask me about Competitive programming, Web Development<br>
-    📈 I'm always looking to improve and learn new techniques, so feel free to connect, discuss, and collaborate!🚀<br>
-    🧰 Reach me at : krishnasharma0619@gmail.com<br>
-  </samp>
-</p>
 
 <!---
 KrishnaSharma004/KrishnaSharma004 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
